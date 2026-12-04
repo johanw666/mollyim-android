@@ -12,7 +12,7 @@ plugins {
 }
 
 val canonicalVersionCode = 1786
-val canonicalVersionName = "8.37.3"
+val canonicalVersionName = "8.37.3-2.0-JW"
 val currentHotfixVersion = 0
 val maxHotfixVersions = 100
 val mollyRevision = 2
@@ -164,7 +164,8 @@ android {
   }
 
   defaultConfig {
-    val sourceVersionNameWithRevision = "${canonicalVersionName}-${mollyRevision}"
+    //val sourceVersionNameWithRevision = "${canonicalVersionName}-${mollyRevision}"
+    val sourceVersionNameWithRevision = "${canonicalVersionName}" // JW
 
     versionCode = (canonicalVersionCode * maxHotfixVersions) + mollyRevision + currentHotfixVersion
     versionName = sourceVersionNameWithRevision
